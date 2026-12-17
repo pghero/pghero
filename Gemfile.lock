@@ -192,8 +192,8 @@ GEM
       racc (~> 1.4)
     os (1.1.4)
     pg (1.6.3)
-    pg_query (6.2.2)
-      google-protobuf (>= 3.25.3)
+    pg_query (18.1.0)
+      google-protobuf (>= 4.34.0)
     pghero (4.1.0)
       activerecord (>= 7.2)
     pp (0.6.3)
@@ -298,7 +298,7 @@ DEPENDENCIES
   google-apis-monitoring_v3
   google-protobuf
   pg
-  pg_query (~> 6)
+  pg_query (~> 18)
   pghero (= 4.1.0)
   propshaft
   puma
@@ -373,7 +373,7 @@ CHECKSUMS
   nokogiri (1.19.7-x86_64-linux-gnu) sha256=25865ccb462f714e712fdf8906fde07849cb6704a808e3d629d75baa5af5dd3b
   os (1.1.4) sha256=57816d6a334e7bd6aed048f4b0308226c5fb027433b67d90a9ab435f35108d3f
   pg (1.6.3) sha256=1388d0563e13d2758c1089e35e973a3249e955c659592d10e5b77c468f628a99
-  pg_query (6.2.2) sha256=316c194160ccfac8af9a7aff55cdc5b2d13bdd8bd8734976c6bddc477e779b6f
+  pg_query (18.1.0) sha256=60eb8aa4774d0b978646e573b1be041665e0a61119fbb3655249c848a7643a6c
   pghero (4.1.0) sha256=e8000515afa825171c27648a1deae267864e054348efe2720d9186c2d2dac3de
   pp (0.6.3) sha256=2951d514450b93ccfeb1df7d021cae0da16e0a7f95ee1e2273719669d0ab9df6
   prettyprint (0.2.0) sha256=2bc9e15581a94742064a3cc8b0fb9d45aae3d03a1baa6ef80922627a0766f193
