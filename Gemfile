@@ -3,7 +3,7 @@ source "https://rubygems.org"
 gem "rails", "~> 8.1.0"
 gem "propshaft"
 gem "pg", force_ruby_platform: true
-gem "pghero", "4.1.0"
+gem "pghero", "4.1.1"
 gem "pg_query", "~> 18"
 gem "google-protobuf", force_ruby_platform: true
 gem "puma"
